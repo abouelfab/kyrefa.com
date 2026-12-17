@@ -1,1 +1,31 @@
-# kyrefa.com
+# kyrefa.com — "My Big ABC Coloring Adventure"
+
+A static site with no build step and no framework. It is served from Cloudflare Workers as static assets, which are free and unlimited.
+
+```
+wrangler.jsonc   Cloudflare Workers config (serves ./public, uses 404.html for missing pages)
+public/          the website itself
+```
+
+## Settings (top of `public/assets/js/main.js`)
+- `amazonUrl`: while empty, all buy buttons, the "Where can I buy" FAQ and the footer shop link stay hidden, and the page simply describes the book. Paste the Amazon link and they all appear and point to it.
+- `newsletterEndpoint`: while empty, the email sign-up form stays hidden. To turn it on for free, create a form in Kit (kit.com; the free plan covers up to 10,000 subscribers) and paste `https://app.kit.com/forms/<FORM_ID>/subscriptions`.
+
+When the book is on Amazon, also add `isbn`, `offers` (price) and the "Where can I buy" question back into the JSON-LD in `public/index.html`.
+
+## Deploy to Cloudflare Workers
+Install Node.js, then, in this folder:
+```bash
+npx wrangler login
+npx wrangler deploy
+```
+Then, in the Cloudflare dashboard, go to Workers & Pages, select **kyrefa**, open Settings, then Domains & Routes, and add the custom domains `kyrefa.com` and `www.kyrefa.com` (the domain must be on Cloudflare DNS).
+To send www to the bare domain, go to Rules, then Redirect Rules, and redirect `www.kyrefa.com/*` to `https://kyrefa.com/${1}` (301).
+
+To update the site later, edit the files and run `npx wrangler deploy` again. You can also connect a GitHub repo (Settings, then Build) so every push deploys automatically.
+
+## After launch
+- Add the site to Google Search Console and submit `https://kyrefa.com/sitemap.xml`.
+- Check the structured data with Google's Rich Results Test.
+- For free analytics without cookies, turn on Cloudflare Web Analytics in the dashboard.
+- Email `hello@kyrefa.com` can be set up for free with Cloudflare Email Routing, which forwards it to your Gmail.

@@ -1,0 +1,12 @@
+{
+  // Static site served by Cloudflare Workers (assets only, no Worker code):
+  // static asset requests are free and unlimited.
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "kyrefa",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  }
+}

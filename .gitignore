@@ -1,0 +1,9 @@
+# Dependencies and local tooling
+node_modules/
+.wrangler/
+.dev.vars*
+.env*
+
+# OS / editor
+.DS_Store
+Thumbs.db
