@@ -8,10 +8,10 @@ public/          the website itself
 ```
 
 ## Settings (top of `public/assets/js/main.js`)
-- `amazonUrl`: while empty, all buy buttons, the "Where can I buy" FAQ and the footer shop link stay hidden, and the page simply describes the book. Paste the Amazon link and they all appear and point to it.
+- `amazonUrl`: the book's Amazon link (https://www.amazon.com/dp/B0HXL9PG4D). The buy buttons in `index.html` already point to it. If this setting is ever emptied, the buy buttons hide and the page falls back to the free pages and online coloring.
 - `newsletterEndpoint`: while empty, the email sign-up form stays hidden. To turn it on for free, create a form in Kit (kit.com; the free plan covers up to 10,000 subscribers) and paste `https://app.kit.com/forms/<FORM_ID>/subscriptions`.
 
-When the book is on Amazon, also add `isbn`, `offers` (price) and the "Where can I buy" question back into the JSON-LD in `public/index.html`.
+Optional: add the book's `isbn` and an `offers` block (price) to the Book JSON-LD in `public/index.html`.
 
 ## Deploy to Cloudflare Workers
 Install Node.js, then, in this folder:

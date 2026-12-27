@@ -6,7 +6,7 @@
   const SETTINGS = {
     // The book's Amazon link (e.g. https://www.amazon.com/dp/XXXXXXXXXX).
     // While empty, every buy button stays hidden and the page simply describes the book.
-    amazonUrl: '',
+    amazonUrl: 'https://www.amazon.com/dp/B0HXL9PG4D',
     // Free Kit (kit.com) form endpoint, e.g. https://app.kit.com/forms/1234567/subscriptions
     // While empty, the email sign-up form stays hidden.
     newsletterEndpoint: ''
