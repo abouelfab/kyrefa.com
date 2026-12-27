@@ -313,3 +313,4 @@ dialog.lightbox::backdrop{background:rgba(20,22,44,.82);backdrop-filter:blur(4px
 @media print{.site-header,.studio,.final,.site-footer,.free{display:none}}
 [hidden]{display:none!important}
 @media (max-width:520px){.gallery{grid-template-columns:1fr 1fr;gap:.9rem}.page-btn .cap{font-size:.82rem}.friend figure{aspect-ratio:16/11}}
+.inside-note{text-align:center;color:var(--muted);max-width:720px;margin:2rem auto 0;font-weight:700}
