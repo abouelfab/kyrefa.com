@@ -11,7 +11,6 @@ SITE = 'https://kyrefa.com'
 AUTHOR = 'Rebecca Roukoz'
 EMAIL = 'hello@kyrefa.com'
 AMZ = 'https://www.amazon.com/dp/'
-AMZ_ALL = 'https://www.amazon.com/s?k=rebecca+roukoz&i=stripbooks'
 GROUP_IMG = '<img class="group" src="/assets/img/friends-group.webp" width="1100" height="371" loading="lazy" alt="Kylo the Bear, Kyra the Turtle, Reby the Bunny and Fab the Penguin waving together">'
 
 
@@ -263,7 +262,6 @@ def footer():
         <h3>Our books</h3>
         <ul>
 {books}
-          <li><a href="{AMZ_ALL}" rel="noopener" target="_blank">All our books on Amazon ↗</a></li>
         </ul>
       </div>
       <div>
@@ -684,7 +682,6 @@ def home():
         <li><span class="age age--indigo">5–8</span><span><strong>Ready to read and write Arabic letters?</strong> Go <a href="{b3['url']}">From Alif to Yay!</a> — no Arabic needed.</span></li>
       </ul>
     </div>
-    <p class="all-books reveal"><a class="btn btn--light" href="{AMZ_ALL}" rel="noopener" target="_blank"><svg aria-hidden="true"><use href="#i-cart"/></svg>See all our books on Amazon</a></p>
   </div>
 </section>
 

@@ -397,5 +397,4 @@ dialog.lightbox::backdrop{background:rgba(20,22,44,.82);backdrop-filter:blur(4px
 @media (max-width:900px){.footer-grid--4{grid-template-columns:1fr 1fr}}
 @media (max-width:560px){.footer-grid--4{grid-template-columns:1fr}}
 @media (max-width:900px){.fan-wrap{max-width:420px;margin-top:1rem}}
-.all-books{text-align:center;margin:2rem 0 0}
 .gallery img,.lightbox img,.feature-pages img{-webkit-user-drag:none;user-select:none;-webkit-touch-callout:none}
