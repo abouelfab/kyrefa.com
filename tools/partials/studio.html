@@ -1,0 +1,39 @@
+<!-- ============ COLOR ONLINE ============ -->
+<section class="section studio" id="color-online" aria-labelledby="studio-title">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">Free online coloring</p>
+      <h2 id="studio-title">Try it now — color a page!</h2>
+      <p>Pick a color, then tap any shape to fill it in. Real pages from the book, free to play with. When you're done, save your masterpiece.</p>
+    </div>
+    <div class="studio-grid">
+      <div class="panel panel--palette">
+        <h3>Pick a color</h3>
+        <div class="palette" id="palette" role="radiogroup" aria-label="Colors"></div>
+        <div class="tools">
+          <button class="tool" id="tool-eraser" aria-pressed="false"><svg aria-hidden="true"><use href="#i-eraser"/></svg>Eraser</button>
+          <button class="tool" id="tool-undo"><svg aria-hidden="true"><use href="#i-undo"/></svg>Undo</button>
+          <button class="tool" id="tool-clear"><svg aria-hidden="true"><use href="#i-trash"/></svg>Start over</button>
+          <button class="tool" id="tool-save"><svg aria-hidden="true"><use href="#i-download"/></svg>Save picture</button>
+        </div>
+      </div>
+      <div class="canvas-wrap">
+        <canvas id="color-canvas" width="850" height="1100" aria-label="Coloring page. Click or tap an area to fill it with the selected color."></canvas>
+        <div class="loading" id="canvas-loading">Loading page…</div>
+      </div>
+      <div class="panel panel--pages">
+        <h3>Choose a page</h3>
+        <div class="pickers" id="pickers">
+          <button class="picker" aria-pressed="true" data-src="/assets/img/color/meet-kylo.png"><img src="/assets/img/thumbs/meet-kylo.webp" width="420" height="544" loading="lazy" alt="Meet Kylo"></button>
+          <button class="picker" aria-pressed="false" data-src="/assets/img/color/letter-a-apple.png"><img src="/assets/img/thumbs/letter-a-apple.webp" width="420" height="544" loading="lazy" alt="Letter A – Apple"></button>
+          <button class="picker" aria-pressed="false" data-src="/assets/img/color/meet-reby.png"><img src="/assets/img/thumbs/meet-reby.webp" width="420" height="544" loading="lazy" alt="Meet Reby"></button>
+          <button class="picker" aria-pressed="false" data-src="/assets/img/color/fab-flies-an-airplane.png"><img src="/assets/img/thumbs/fab-flies-an-airplane.webp" width="420" height="544" loading="lazy" alt="Fab flies an airplane"></button>
+          <button class="picker" aria-pressed="false" data-src="/assets/img/color/dolphin.png"><img src="/assets/img/thumbs/dolphin.webp" width="420" height="544" loading="lazy" alt="Dolphin"></button>
+          <button class="picker" aria-pressed="false" data-src="/assets/img/color/unicorn.png"><img src="/assets/img/thumbs/unicorn.webp" width="420" height="544" loading="lazy" alt="Unicorn"></button>
+        </div>
+        <p class="studio-note">Loved it? There are hundreds more pages waiting in our books.</p>
+        <a class="btn btn--light btn--sm" style="margin-top:.75rem" href="/#books"><svg aria-hidden="true"><use href="#i-book"/></svg>See our books</a>
+      </div>
+    </div>
+  </div>
+</section>

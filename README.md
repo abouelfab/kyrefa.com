@@ -29,3 +29,15 @@ To update the site later, edit the files and run `npx wrangler deploy` again. Yo
 - Check the structured data with Google's Rich Results Test.
 - For free analytics without cookies, turn on Cloudflare Web Analytics in the dashboard.
 - Email `hello@kyrefa.com` can be set up for free with Cloudflare Email Routing, which forwards it to your Gmail.
+
+## Pages (generated)
+
+The home page and the three book pages are built by `tools/build_pages.py` from the book data at the top of that file
+and the shared sections in `tools/partials/`. After editing either, run:
+
+```bash
+python3 tools/build_pages.py
+```
+
+and commit the updated files in `public/`. Book pages live at `/books/<slug>/`.
+Only preview images (watermarked at full size) and the 5-page free sample are published — never the full book PDFs.

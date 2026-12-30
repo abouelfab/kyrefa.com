@@ -13,7 +13,7 @@
   };
 
   if (SETTINGS.amazonUrl) {
-    document.querySelectorAll('a[href*="amazon.com"]').forEach(a => { a.href = SETTINGS.amazonUrl; });
+    
     document.querySelectorAll('.js-buy').forEach(el => { el.hidden = false; });
     document.querySelectorAll('.js-nobuy').forEach(el => { el.hidden = true; });
   }
@@ -45,6 +45,7 @@
 
   /* ---- Gallery: filters, show more, lightbox ---------------------------- */
   const gallery = document.getElementById('gallery');
+  if (gallery) {
   const moreBtn = document.getElementById('gallery-more');
   const chips = document.querySelectorAll('.chip');
   let expanded = false;
@@ -55,9 +56,9 @@
     gallery.querySelectorAll('li').forEach(li => { li.hidden = f !== 'all' && li.dataset.cat !== f; });
     const collapse = f === 'all' && !expanded;
     gallery.classList.toggle('is-collapsed', collapse);
-    moreBtn.parentElement.hidden = !collapse;
+    if (moreBtn) moreBtn.parentElement.hidden = !collapse;
   }));
-  moreBtn.addEventListener('click', () => {
+  if (moreBtn) moreBtn.addEventListener('click', () => {
     expanded = true; gallery.classList.remove('is-collapsed'); moreBtn.parentElement.hidden = true;
   });
 
@@ -87,11 +88,16 @@
     if (e.key === 'ArrowLeft') show(current - 1);
     if (e.key === 'ArrowRight') show(current + 1);
   });
+  }
+
+  /* ---- Book previews: no right-click save / drag on page images -------- */
+  document.addEventListener('contextmenu', e => { if (e.target.closest('.gallery img, .lightbox img, .feature-pages img')) e.preventDefault(); });
+  document.addEventListener('dragstart', e => { if (e.target.closest('.gallery img, .lightbox img, .feature-pages img')) e.preventDefault(); });
 
   /* ---- Newsletter (only shown once an endpoint is set) ---------------- */
   const form = document.getElementById('newsletter');
   const msg = document.getElementById('nl-msg');
-  if (SETTINGS.newsletterEndpoint) {
+  if (form && SETTINGS.newsletterEndpoint) {
     form.hidden = false;
     form.addEventListener('submit', async e => {
       e.preventDefault();

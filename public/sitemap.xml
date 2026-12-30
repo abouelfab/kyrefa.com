@@ -2,11 +2,25 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://kyrefa.com/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-30</lastmod>
+  </url>
+  <url>
+    <loc>https://kyrefa.com/books/my-big-abc-coloring-adventure/</loc>
+    <lastmod>2026-12-30</lastmod>
     <image:image><image:loc>https://kyrefa.com/assets/img/cover-1200.jpg</image:loc></image:image>
   </url>
   <url>
+    <loc>https://kyrefa.com/books/my-big-abc-coloring-adventure-english-arabic/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <image:image><image:loc>https://kyrefa.com/assets/img/books/my-big-abc-coloring-adventure-english-arabic/cover-1200.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://kyrefa.com/books/from-alif-to-yay/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <image:image><image:loc>https://kyrefa.com/assets/img/books/from-alif-to-yay/cover-1200.jpg</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://kyrefa.com/privacy</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
 </urlset>
